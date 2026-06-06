@@ -1,0 +1,30 @@
+
+.thanks__content {
+    height: 100vh;
+    width: 1230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.thanks__background {
+    position: absolute;
+    font-size: 15vw;
+    color: rgba(232, 222, 212, 0.4);
+    z-index: -1;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.thanks__heading {
+    color: #7A6E65;
+}
+
+.form__button-home {
+    padding: 5px 30px;
+    border: none;
+    background: #7A6E65;
+    color: #fff;
+}

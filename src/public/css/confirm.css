@@ -1,0 +1,66 @@
+.contact-form__heading {
+    margin-bottom: 40px;
+    text-align: center;
+    color: #7A6E65;
+    font-family: Georgia, 'Times New Roman', serif;
+    border-bottom: 2px solid #E8DED4;
+}
+
+.contact-form__confirm {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #7A6E65;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.confirm-table {
+    margin: 0 auto;
+    padding: 0px 15px;
+    max-width: 1230px;
+    text-align: center;
+    color: #7A6E65;
+}
+
+.confirm-table__inner {
+    width: 100%;
+    font-family: Georgia, 'Times New Roman', serif;
+    border-collapse:collapse;
+    vertical-align: middle;
+    margin-bottom: 40px;
+}
+.confirm-table__row {
+    width: 200px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.confirm-table__header {
+    width: 30%;
+    background-color: #A89E97;
+    color: #ddd;
+    padding: 15px 30px;
+}
+
+.confirm-table__text {
+    padding: 15px 30px;
+}
+
+.form__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form__button-submit {
+    padding: 5px 30px;
+    border: none;
+    background: #7A6E65;
+    color: #fff;
+}
+
+.form__button-fix {
+    padding: 5px 30px;
+    border: none;
+    background: none;
+    text-decoration: underline;
+}
